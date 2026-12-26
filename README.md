@@ -39,14 +39,18 @@ It demonstrates a full, reproducible workflow for training, evaluating, and savi
 ## How to Use
 1. Clone this repository:
    ```bash
-   git clone https://github.com/khaledimran/adaboost-regressor.git
+   git clone https://github.com/56Percentt/adaboost-regressor.git
    cd adaboost-regressor
    ```
-2. Open the notebook in **Jupyter** or **Google Colab**:
+2. Install the dependencies:
    ```bash
-   adaboost_regressor.ipynb
+   pip install -r requirements.txt
    ```
-3. Run all cells sequentially.  
+3. Open the notebook in **Jupyter** or **Google Colab**:
+   ```bash
+   AdaBoost_Regressor.ipynb
+   ```
+4. Run all cells sequentially.  
    The trained model and schema will be saved to the `artifacts/` directory.  
 
 ---
@@ -64,7 +68,7 @@ After running, you’ll find:
 - scikit-learn ≥ 1.2  
 - pandas, numpy, matplotlib, scipy, joblib  
 
-(You can install these using `pip install -r requirements.txt` if you add one.)
+Install them with `pip install -r requirements.txt`.
 
 ---
 
